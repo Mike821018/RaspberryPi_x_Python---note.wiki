@@ -17,3 +17,5 @@ ord() <=> chr(): ascii code轉int
 取消註解hdmi_group=1, hdmi_mode=1, hdmi_driver=2, hdmi_force_hotplug=1
 
 組態設定: raspi_config
+
+在ubuntu上透過vncserver/vncviewer開啟raspberry圖形介面
