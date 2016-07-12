@@ -13,5 +13,7 @@ ord() <=> chr(): ascii code轉int
 
 # RaspberryPi
 
-燒錄轉VGA: 取消註解hdmi_group=1, hdmi_mode=1, hdmi_driver=2, hdmi_force_hotplug=1
+燒錄轉VGA: 
+取消註解hdmi_group=1, hdmi_mode=1, hdmi_driver=2, hdmi_force_hotplug=1
+
 組態設定: raspi_config
