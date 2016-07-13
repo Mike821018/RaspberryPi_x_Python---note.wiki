@@ -23,7 +23,7 @@ append(b)會把b視為一個element加入a, extend(b)會把b直接接在a後面
 
 在ubuntu上透過vncserver/vncviewer開啟raspberry圖形介面
 
-** GPIO **  
+**GPIO**  
 GPIO14, 15(pin 8, 10): 預設為UAR, 可轉USB在電腦登入RaspberryPi, 平常盡量避免使用。  
 
 add_event_detect(pin,edge,bouncetime=50): 利用bouncetime來避免ripple  
