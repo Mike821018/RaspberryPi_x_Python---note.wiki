@@ -11,6 +11,9 @@ ord() <=> chr(): ascii code轉int
 
 "{0}...{1}...".format(a,b) :將format裡的第n個object填入
 
+若b為list  
+append(b)會把b視為一個element加入a, extend(b)會把b直接接在a後面
+
 # RaspberryPi
 
 燒錄轉VGA:  
@@ -19,3 +22,6 @@ ord() <=> chr(): ascii code轉int
 組態設定: raspi_config
 
 在ubuntu上透過vncserver/vncviewer開啟raspberry圖形介面
+
+** GPIO **  
+GPIO14, 15(pin 8, 10): 預設為UAR, 可轉USB在電腦登入RaspberryPi, 平常盡量避免使用。  
