@@ -28,3 +28,5 @@ GPIO14, 15(pin 8, 10): 預設為UAR, 可轉USB在電腦登入RaspberryPi, 平常
 
 add_event_detect(pin,edge,bouncetime=50): 利用bouncetime來避免ripple  
 add_event_callback(pin, function_name): 需注意此會自動幫function導入變數pin 
+
+對於需要high voltage的元件, 可把+接supply, -接GPIO, 利用GPIO=input時會有高阻抗的特性來形成斷路, 藉此來模擬off  
