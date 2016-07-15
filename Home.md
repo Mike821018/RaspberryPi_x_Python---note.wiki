@@ -1,1 +1,1 @@
-This is my internship diary. :P
+This is my internship diary :P
