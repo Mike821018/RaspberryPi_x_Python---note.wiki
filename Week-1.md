@@ -14,6 +14,10 @@ ord() <=> chr(): ascii code轉int
 若b為list  
 append(b)會把b視為一個element加入a, extend(b)會把b直接接在a後面
 
+class:  
+def __...__(self,...): 設定內部限定的函式, self則是將class內部宣告的變數引入  
+self.a = ...: 指向在class內部的變數  
+
 # RaspberryPi
 
 燒錄轉VGA:  
