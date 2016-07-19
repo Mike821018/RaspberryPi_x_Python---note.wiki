@@ -19,8 +19,8 @@ global a, nonlocal a: 呼叫非區域變數a
 yield a: 類似return, 是一個中斷點, 當在外部呼叫next(...)時會執行到此並回傳a, 直到下次呼叫next(...)才繼續執行下去  
 
 **class:**  
-def __init__(self,...): 在宣告class的時候自動執行  
-def __repr__(self,...): 呼叫class時會回傳的東西  
+def /__init__(self,...): 在宣告class的時候自動執行  
+def /__repr__(self,...): 呼叫class時會回傳的東西  
 self.a = ...: 指向在class內部的變數  
 __a = ...: 內部變數
 
