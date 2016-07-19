@@ -22,7 +22,9 @@ yield a: 類似return, 是一個中斷點, 當在外部呼叫next(...)時會執�
 def \__init__(self,...): 在宣告class的時候自動執行  
 def \__repr__(self,...): 呼叫class時會回傳的東西  
 self.a = ...: 指向在class內部的變數  
-__a = ...: 內部變數
+__a = ...: 內部變數  
+class ...(a): 繼承class a  
+super().a: 從繼承來的class引入a  
 
 # RaspberryPi
 
