@@ -36,7 +36,7 @@ super().a: 從繼承來的class引入a
 在ubuntu上透過vncserver/vncviewer開啟raspberry圖形介面
 
 **GPIO**  
-GPIO14, 15(pin 8, 10): 預設為UAR, 可轉USB在電腦登入RaspberryPi, 平常盡量避免使用。  
+GPIO14, 15(pin 8, 10): 預設為UART, 可轉USB在電腦登入RaspberryPi, 平常盡量避免使用。  
 
 add_event_detect(pin,edge,bouncetime=50): 利用bouncetime來避免ripple  
 add_event_callback(pin, function_name): 需注意此會自動幫function導入變數pin 
