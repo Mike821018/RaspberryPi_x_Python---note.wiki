@@ -14,9 +14,15 @@ ord() <=> chr(): ascii code轉int
 若b為list  
 append(b)會把b視為一個element加入a, extend(b)會把b直接接在a後面
 
-class:  
-def __...__(self,...): 設定內部限定的函式, self則是將class內部宣告的變數引入  
+**function:**  
+global a, nonlocal a: 呼叫非區域變數a  
+yield a: 類似return, 是一個中斷點, 當在外部呼叫next(...)時會執行到此並回傳a, 直到下次呼叫next(...)才繼續執行下去  
+
+**class:**  
+def __init__(self,...): 在宣告class的時候自動執行  
+def __repr__(self,...): 呼叫class時會回傳的東西  
 self.a = ...: 指向在class內部的變數  
+__a = ...: 內部變數
 
 # RaspberryPi
 
