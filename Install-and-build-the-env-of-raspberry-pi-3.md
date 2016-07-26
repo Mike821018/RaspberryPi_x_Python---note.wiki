@@ -1,5 +1,5 @@
 # Step 1: 格式化SDcard
-**On windows:**
+**On windows:**  
 用SD Formatte格式化SDcard  
 ![](http://imgur.com/6qcN4BV.png)
 
