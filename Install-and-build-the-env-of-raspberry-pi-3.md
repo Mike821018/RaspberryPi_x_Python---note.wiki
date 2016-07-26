@@ -1,7 +1,7 @@
 # Step 1: 格式化SDcard
 On windows:
 用SD Formatte格式化SDcard  
-![](imgur.com/a/NUP35.png)
+![](http://imgur.com/6qcN4BV.png)
 
 [軟體下載位置](https://www.sdcard.org/downloads/formatter_4/)  
 On Linux:  
