@@ -34,8 +34,8 @@ On Windows:
 -> 選擇Session(New session) ![](http://imgur.com/FNheCwk.png)  
 -> 選擇SSH ![](http://imgur.com/Hh1QDe9.png)  
 -> Remote host 輸入剛剛記下的IP, Specify username 輸入pi  
--> 選Advanced SSH settings, 將Remote environment設為LXDE desktop, 按OK
--> 這時左側會產生剛剛設定好的server, 點兩下開啟, 輸入預設密碼raspberry
+-> 選Advanced SSH settings, 將Remote environment設為LXDE desktop, 按OK  
+-> 這時左側會產生剛剛設定好的server, 點兩下開啟, 輸入預設密碼raspberry  
 即可以圖形介面連上raspberry pi 3桌面  
 
 On Linux:  
