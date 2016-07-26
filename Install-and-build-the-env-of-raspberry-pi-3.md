@@ -14,7 +14,7 @@
 用[win32diskimager](http://sourceforge.net/projects/win32diskimager/) 將剛剛的img檔燒進SDcard:  
 點資料夾圖示 -> 選擇剛剛解壓縮的img檔 -> 在Device選擇SDcard的位置 -> Write -> Yes
 
-# Step 3: 設定VGA(Optional)  
+# Step 3: 設定VGA  
 HDMI轉VGA螢幕可能無法顯示  
 將SDcard插入電腦 -> 打開config.txt  
 ->uncommand(刪除#號): hdmi_group=1, hdmi_mode=1, hdmi_driver=2, hdmi_force_hotplug=1
