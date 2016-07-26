@@ -1,7 +1,7 @@
 # Step 1: 格式化SDcard
 On windows:
 用SD Formatte格式化SDcard  
-![](imgur.com/a/NUP35)
+![](imgur.com/a/NUP35.png)
 
 [軟體下載位置](https://www.sdcard.org/downloads/formatter_4/)  
 On Linux:  
@@ -31,8 +31,8 @@ HDMI轉VGA螢幕可能無法顯示
 
 On Windows:  
 在電腦打開[Mobaxterm](http://mobaxterm.mobatek.net/download.html)  
--> 選擇Session(New session) ![](http://imgur.com/FNheCwk)  
--> 選擇SSH ![](http://imgur.com/Hh1QDe9)  
+-> 選擇Session(New session) ![](http://imgur.com/FNheCwk.png)  
+-> 選擇SSH ![](http://imgur.com/Hh1QDe9.png)  
 -> Remote host 輸入剛剛記下的IP, Specify username 輸入pi  
 -> 選Advanced SSH settings, 將Remote environment設為LXDE desktop, 按OK
 -> 這時左側會產生剛剛設定好的server, 點兩下開啟, 輸入預設密碼raspberry
