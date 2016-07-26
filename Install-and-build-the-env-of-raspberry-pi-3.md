@@ -1,16 +1,16 @@
 # Step 1: 格式化SDcard
-On windows:
+** On windows: **
 用SD Formatte格式化SDcard  
 ![](http://imgur.com/6qcN4BV.png)
 
 [軟體下載位置](https://www.sdcard.org/downloads/formatter_4/)  
-On Linux:  
+** On Linux: **  
 用Gparted格式化SDcard  
 
 # Step 2: 燒錄Kernal  
 到[官方網站](https://www.raspberrypi.org/downloads/raspbian/) 下載RASPBIAN JESSIE並解壓縮  
 
-On windows:  
+** On windows: **  
 用[win32diskimager](http://sourceforge.net/projects/win32diskimager/) 將剛剛的img檔燒進SDcard:  
 點資料夾圖示 -> 選擇剛剛解壓縮的img檔 -> 在Device選擇SDcard的位置 -> Write -> Yes
 
@@ -29,7 +29,7 @@ HDMI轉VGA螢幕可能無法顯示
 打開Pi 3的Terminal -> 輸入sudo raspi-config -> 按下選到Advanced Options按Enter  
 -> 選到SSH按Enter -> Yes  
 
-On Windows:  
+** On Windows: **  
 在電腦打開[Mobaxterm](http://mobaxterm.mobatek.net/download.html)  
 -> 選擇Session(New session) ![](http://imgur.com/FNheCwk.png)  
 -> 選擇SSH ![](http://imgur.com/Hh1QDe9.png)  
@@ -38,7 +38,7 @@ On Windows:
 -> 這時左側會產生剛剛設定好的server, 點兩下開啟, 輸入預設密碼raspberry  
 即可以圖形介面連上raspberry pi 3桌面  
 
-On Linux:  
+** On Linux: **  
 先在Raspberry pi 3的Terminal上輸入sudo apt-get install tighevncserver  
 -> 輸入預設密碼raspberry -> 等待安裝完成  
 再在Ubuntu的Terminal上輸入sudo apt-get install vncviewer  
