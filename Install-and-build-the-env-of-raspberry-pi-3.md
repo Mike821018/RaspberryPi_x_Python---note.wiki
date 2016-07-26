@@ -44,5 +44,6 @@ On Linux:
 再在Ubuntu的Terminal上輸入sudo apt-get install vncviewer  
 -> 輸入密碼 -> 等待安裝完成  
 -> 輸入ssh -X pi@剛剛記下的IP -> 輸入預設密碼raspberry -> 輸入vncserver  
--> 輸入exit或開啟新的Terminal -> 輸入vncviewer 剛剛記的IP:5901 ->輸入預設密碼raspberry  
+-> 輸入exit或開啟新的Terminal -> 輸入vncviewer 剛剛記的IP:5901(ex:192.168.0.242:5901)  
+->輸入預設密碼raspberry  
 即可以圖形介面連線到raspberry pi 3桌面
