@@ -1,3 +1,6 @@
+-bluez on python-  
+參考:https://github.com/IanHarvey/bluepy
+
 -beacon廣播-  
 sudo hcitool -i hciX cmd 0x08 0x0008 [cmd(total:32byte)]  
 sudo hciconfig hciX leadv 0/3(connectable/not connectable)  
