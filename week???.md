@@ -56,7 +56,7 @@ from collections import defaultdict
 可以採用下面的架構  
 寫好後先sudo myshell.sh start與sudo myshell.sh stop確定沒有問題  
 可以用ps -ef來查看程序是否有成功執行  
-最後用 sudo update-rc.d myshell.sh defaults 99 1自動加入開關機執行程序  
+最後用 sudo update-rc.local myshell.sh defaults 99 1自動加入開關機執行程序  
 注意99與1分別是開機與關機時的順序, 建議相加為100, 數字越大越慢執行  
 template:  
 >\#! /bin/sh
