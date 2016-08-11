@@ -35,7 +35,7 @@ pass : do nothing
 def ...(...) : 函式定義, 可以用 f=func來將一個新的變數定義為函式, (a=b)可把b設成a的default值  
 
 raise : 引起例外  
-若使用
+若使用  
 try:  
 &nbsp;&nbsp;&nbsp;&nbsp;raise ...  
 except ...:
