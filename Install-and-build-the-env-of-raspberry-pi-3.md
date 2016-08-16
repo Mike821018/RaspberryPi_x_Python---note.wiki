@@ -17,7 +17,8 @@
 # Step 3: 設定VGA  
 HDMI轉VGA螢幕可能無法顯示  
 將SDcard插入電腦 -> 打開config.txt  
-->uncommand(刪除#號): hdmi_group=2, hdmi_mode=16, hdmi_driver=2, hdmi_force_hotplug=1
+->uncommand(刪除#號): hdmi_group=2, hdmi_mode=16, hdmi_driver=2, hdmi_force_hotplug=1  
+[參數設定參考此處](http://elinux.org/RPiconfig)  
 
 # Step 4: Wifi連線(Optional)  
 接上螢幕 -> 插入SDcard -> 接上電源(等開機)  
