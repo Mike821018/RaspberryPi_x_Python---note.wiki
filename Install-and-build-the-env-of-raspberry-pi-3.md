@@ -47,7 +47,7 @@ HDMI轉VGA螢幕可能無法顯示
 -> 回到Terminal後, 輸入sudo aptitude -y install task-chinese-t-desktop使中文能正常顯示  
 ![](http://imgur.com/WpSiMXy.jpg)  
 -> 輸入sudo apt-get install scim scim-tables-zh安裝中文輸入(optional)  
-![](http://imgur.com/WpSiMXy.jpg)  
+![](http://imgur.com/girjhsy.jpg)  
 -> 等安裝完後reboot, 完成設定  
 
 # Step 5: Wifi連線(Optional)  
